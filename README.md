@@ -92,12 +92,6 @@ Los estados más valiosos son aquellos:
 2. **Alejados de agujeros (H)**: Menor riesgo
 3. **Con rutas directas**: Menos pasos = menos descuento
 
-### Convergencia
-
-- El algoritmo converge en ~50-100 iteraciones (depende de γ y ε)
-- La convergencia es exponencial
-- Con γ=0.9, el valor del estado inicial es ~0.07
-
 ---
 
 ## 🧮 Ecuación de Bellman
